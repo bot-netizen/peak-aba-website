@@ -1,0 +1,23 @@
+# Old WordPress addresses -> new pages (301 = permanent, keeps Google rankings).
+# Works on Cloudflare Pages and Netlify.
+/aba-ibi/                       /services/aba-ibi-therapy/          301
+/language-communication/        /services/language-communication/   301
+/social-skills-social-groups/   /services/social-skills-groups/     301
+/behavioral-therapy/            /services/behavioural-therapy/      301
+/about-us/                      /about/                             301
+/team/                          /about/                             301
+/team/*                         /about/                             301
+/contact-us/                    /contact/                           301
+/contacts/                      /contact/                           301
+/thank-you/                     /contact/                           301
+/events/                        /programs-events/                   301
+/resources/                     /faq/                               301
+/blog/                          /faq/                               301
+/category/*                     /faq/                               301
+/how-aba-therapy-helps-children-navigate-peer-interactions-and-friendships/  /services/social-skills-groups/  301
+/how-emotion-regulation-techniques-benefit-children-with-autism/             /services/behavioural-therapy/   301
+/wp-admin/*                     /                                   301
+/wp-login.php                   /                                   301
+/dishes/*                       /                                   301
+/testimonials/*                 /                                   301
+/author/*                       /                                   301

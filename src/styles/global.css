@@ -1,0 +1,72 @@
+/* Peak ABA Services: site-wide styles.
+   Colours: navy #14233C, green #00804B, blue #2368A8, sun #FFD27A,
+   mint #EAF7F0, sky #EAF3FB, cream #FFF8EC. Green and blue are deep
+   enough for white text and links to pass WCAG AA contrast. */
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #14233C;
+  font-family: Inter, system-ui, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+
+a { color: #2368A8; }
+a:hover { color: #14233C; }
+:focus-visible { outline: 3px solid #E39A14; outline-offset: 3px; border-radius: 6px; }
+
+/* Page wrapper: layout responds to the page width (container queries). */
+.page { container-type: inline-size; container-name: page; overflow-x: clip; }
+
+.wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; box-sizing: border-box; }
+
+.skip-link {
+  position: absolute; left: 12px; top: -60px; z-index: 100;
+  padding: 12px 18px; border-radius: 12px; background: #14233C; color: #ffffff; font-weight: 600;
+}
+.skip-link:focus { top: 12px; color: #ffffff; }
+
+/* Header */
+.menu-btn { display: none !important; }
+.mobile-menu {
+  display: flex; flex-direction: column; gap: 2px;
+  padding: 8px 20px 20px; border-top: 1px solid #E6ECF2; background: #ffffff;
+}
+.mobile-menu[hidden] { display: none; }
+.mobile-menu a {
+  display: flex; align-items: center; min-height: 48px; padding: 0 12px; border-radius: 12px;
+  color: #14233C; text-decoration: none; font-weight: 600;
+}
+.mobile-menu a:hover { background: #F5F8FB; }
+.mobile-menu a.sub { padding-left: 28px; font-weight: 500; color: #3B4B5F; }
+.mobile-menu a.call { margin-top: 8px; justify-content: center; background: #00804B; color: #ffffff; border-radius: 999px; }
+
+.nav-links a, .nav-phone { white-space: nowrap; }
+
+@container page (min-width: 1101px) { .mobile-menu { display: none !important; } }
+
+@container page (max-width: 1180px) { .nav-phone { display: none !important; } }
+
+@container page (max-width: 1100px) {
+  .nav-links, .nav-phone { display: none !important; }
+  .menu-btn { display: inline-flex !important; }
+}
+
+@container page (max-width: 600px) {
+  .wrap { padding: 0 20px !important; }
+  .hide-sm, .nav-book { display: none !important; }
+  .stack-sm { flex-direction: column !important; align-items: stretch !important; }
+}
+
+.mobile-menu a.call-alt { background: #ffffff; color: #00804B; border: 2px solid #00804B; }
+
+details > summary { list-style-position: outside; }
+details[open] > summary { margin-bottom: 4px; }

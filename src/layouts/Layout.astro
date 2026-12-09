@@ -1,0 +1,56 @@
+---
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  title: string;
+  description: string;
+}
+
+const { title, description } = Astro.props;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="en-CA">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="icon" href="/images/logo-mark.jpg" />
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Peak ABA Services" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL('/images/hero-arms-up.jpg', Astro.site)} />
+    <meta name="theme-color" content="#14233C" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'MedicalBusiness',
+      name: 'Peak ABA Services',
+      url: Astro.site?.toString(),
+      telephone: '+1-647-885-7325',
+      email: 'info@peakabaservices.com',
+      address: [
+        { '@type': 'PostalAddress', streetAddress: '8887 The Gore Rd, Unit 41', addressLocality: 'Brampton', addressRegion: 'ON', postalCode: 'L6P 2K9', addressCountry: 'CA' },
+        { '@type': 'PostalAddress', streetAddress: '5 Brisdale Dr, Unit 108', addressLocality: 'Brampton', addressRegion: 'ON', postalCode: 'L7A 0S9', addressCountry: 'CA' },
+      ],
+    })} />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to main content</a>
+    <div class="page">
+      <Header />
+      <main id="main">
+        <slot />
+      </main>
+      <Footer />
+    </div>
+  </body>
+</html>
