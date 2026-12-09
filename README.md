@@ -46,7 +46,7 @@ npm run preview   # serves the built site
 - **Colours:** navy `#14233C`, green `#00804B`, blue `#2368A8`, sun `#FFD27A`, plus light mint, sky and cream backgrounds.
 - **Contrast:** the green and blue are darker than on the old site so that white text and links meet WCAG AA contrast.
 - **Fonts:** Outfit for headings and Inter for body text, from Google Fonts.
-- **Screen sizes:** layouts adapt to the page width. The full menu shows above 1,100 px; below that it becomes a menu button.
+- **Screen sizes:** layouts adapt to the page width. The full menu shows above 960 px; below that it becomes a menu button.
 
 ## Before launch
 

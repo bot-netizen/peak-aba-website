@@ -51,11 +51,11 @@ a:hover { color: #14233C; }
 
 .nav-links a, .nav-phone { white-space: nowrap; }
 
-@container page (min-width: 1101px) { .mobile-menu { display: none !important; } }
+@container page (min-width: 961px) { .mobile-menu { display: none !important; } }
 
-@container page (max-width: 1180px) { .nav-phone { display: none !important; } }
+@container page (max-width: 1140px) { .nav-phone { display: none !important; } }
 
-@container page (max-width: 1100px) {
+@container page (max-width: 960px) {
   .nav-links, .nav-phone { display: none !important; }
   .menu-btn { display: inline-flex !important; }
 }
