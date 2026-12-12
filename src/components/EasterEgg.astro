@@ -16,16 +16,16 @@
   }
 
   function burst(x: number, y: number) {
-    for (let i = 0; i < 14; i++) {
+    for (let i = 0; i < 18; i++) {
       const star = document.createElement('span');
       star.className = 'egg-star';
       star.textContent = '★';
       star.style.left = `${x}px`;
       star.style.top = `${y}px`;
       star.style.color = colours[i % colours.length];
-      star.style.fontSize = `${14 + Math.random() * 16}px`;
-      star.style.setProperty('--dx', `${(Math.random() - 0.5) * 220}px`);
-      star.style.setProperty('--dy', `${-140 - Math.random() * 140}px`);
+      star.style.fontSize = `${30 + Math.random() * 30}px`;
+      star.style.setProperty('--dx', `${(Math.random() - 0.5) * 340}px`);
+      star.style.setProperty('--dy', `${-200 - Math.random() * 200}px`);
       star.style.setProperty('--spin', `${(Math.random() - 0.5) * 300}deg`);
       star.style.animationDelay = `${Math.random() * 120}ms`;
       document.body.appendChild(star);
