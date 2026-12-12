@@ -2,8 +2,11 @@
 import Layout from '../layouts/Layout.astro';
 ---
 <Layout title="Peak ABA Services | ABA therapy for children in Brampton" description="Centre, home and school-based ABA therapy for children with autism and developmental delays in Brampton, Ontario. BCBAs on site every day.">
-<!-- Hero -->
-<section style="background: #ffffff; padding: 64px 0 72px; overflow: hidden">
+<!-- Hero slideshow: fades every 7 seconds, pauses on hover or focus, has a pause button,
+     and does not move on its own when the device asks for reduced motion. -->
+<section class="hero" aria-roledescription="carousel" aria-label="Peak ABA Services highlights">
+<div class="hero-track" aria-live="off">
+<div class="hero-slide is-active" role="group" aria-roledescription="slide" aria-label="1 of 4">
 <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 500px; min-width: 0">
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #EAF7F0; color: #00663C; font-weight: 600; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #00A05E"></span>ABA therapy for children in Brampton</span>
@@ -37,7 +40,126 @@ import Layout from '../layouts/Layout.astro';
 </div>
 </div>
 </div>
+</div>
+<div class="hero-slide" inert role="group" aria-roledescription="slide" aria-label="2 of 4">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 500px; min-width: 0">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #EAF7F0; color: #00663C; font-weight: 600; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #00A05E"></span>Ontario Autism Program</span>
+<h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(38px, 5cqi, 64px); line-height: 1.06; letter-spacing: -0.02em; margin: 20px 0 20px">Help paying for therapy, made <span class="playful" style="background: linear-gradient(transparent 62%, #FFD27A 62%); padding: 0 4px; color: #00804B">simple</span>.</h2>
+<p style="font-size: 19px; color: #3B4B5F; margin: 0 0 28px; max-width: 560px">We'll explain your Ontario Autism Program funding options and help with the paperwork, so you can focus on your child.</p>
+<div class="stack-sm" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/funding/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 17px; box-sizing: border-box; background: #00804B; color: #ffffff">Read the funding guide</a>
+<a href="/contact/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 17px; box-sizing: border-box; border: 2px solid #2368A8; color: #2368A8">Ask us about funding</a>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; position: relative; display: flex; justify-content: center; padding: 12px 0 28px">
+<div aria-hidden="true" style="position: absolute; width: 200px; height: 200px; border-radius: 50%; background: #CFE6F7; top: -8px; right: 4%; opacity: 0.6"></div>
+<img src="/images/parent-blocks.webp" width="900" height="640" loading="lazy" decoding="async" alt="A father and son building with colourful blocks" style="position: relative; width: 100%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; box-shadow: 0 18px 40px rgba(20, 35, 60, 0.14)">
+</div>
+</div>
+</div>
+<div class="hero-slide" inert role="group" aria-roledescription="slide" aria-label="3 of 4">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 500px; min-width: 0">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #EAF7F0; color: #00663C; font-weight: 600; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #00A05E"></span>Just diagnosed?</span>
+<h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(38px, 5cqi, 64px); line-height: 1.06; letter-spacing: -0.02em; margin: 20px 0 20px">Not sure where to start? We'll <span class="playful" style="background: linear-gradient(transparent 62%, #FFD27A 62%); padding: 0 4px; color: #00804B">guide</span> you.</h2>
+<p style="font-size: 19px; color: #3B4B5F; margin: 0 0 28px; max-width: 560px">Four simple steps from your first call to your child's first session. No pressure, just answers to your questions.</p>
+<div class="stack-sm" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/getting-started/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 17px; box-sizing: border-box; background: #00804B; color: #ffffff">See how to get started</a>
+<a href="tel:6478857325" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 17px; box-sizing: border-box; border: 2px solid #2368A8; color: #2368A8">Call 647-885-7325</a>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; position: relative; display: flex; justify-content: center; padding: 12px 0 28px">
+<div aria-hidden="true" style="position: absolute; width: 200px; height: 200px; border-radius: 50%; background: #FFD27A; top: -8px; right: 4%; opacity: 0.6"></div>
+<img src="/images/about-classroom.webp" width="900" height="640" loading="lazy" decoding="async" alt="A therapist with children raising their hands" style="position: relative; width: 100%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; box-shadow: 0 18px 40px rgba(20, 35, 60, 0.14)">
+</div>
+</div>
+</div>
+<div class="hero-slide" inert role="group" aria-roledescription="slide" aria-label="4 of 4">
+<div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
+<div style="flex: 1 1 500px; min-width: 0">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #EAF7F0; color: #00663C; font-weight: 600; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #00A05E"></span>Groups &amp; camps</span>
+<h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(38px, 5cqi, 64px); line-height: 1.06; letter-spacing: -0.02em; margin: 20px 0 20px">Make friends, build skills, have <span class="playful" style="background: linear-gradient(transparent 62%, #FFD27A 62%); padding: 0 4px; color: #00804B">fun</span>.</h2>
+<p style="font-size: 19px; color: #3B4B5F; margin: 0 0 28px; max-width: 560px">Social skills playgroups, school readiness programs and parent workshops at our two Brampton centres.</p>
+<div class="stack-sm" style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="/programs-events/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; text-decoration: none; font-weight: 600; font-size: 17px; box-sizing: border-box; background: #00804B; color: #ffffff">See programs &amp; events</a>
+</div>
+</div>
+<div style="flex: 1 1 440px; min-width: 0; position: relative; display: flex; justify-content: center; padding: 12px 0 28px">
+<div aria-hidden="true" style="position: absolute; width: 200px; height: 200px; border-radius: 50%; background: #DDF1E6; top: -8px; right: 4%; opacity: 0.6"></div>
+<img src="/images/social-parachute.webp" width="900" height="640" loading="lazy" decoding="async" alt="Children playing with a colourful parachute" style="position: relative; width: 100%; max-width: 520px; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 28px; box-shadow: 0 18px 40px rgba(20, 35, 60, 0.14)">
+</div>
+</div>
+</div>
+</div>
+<button type="button" class="hero-arrow hero-prev" aria-label="Previous slide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 5l-7 7 7 7"/></svg></button>
+<button type="button" class="hero-arrow hero-next" aria-label="Next slide"><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l7 7-7 7"/></svg></button>
+<div class="wrap hero-controls">
+<button type="button" class="hero-dot" aria-label="Show slide 1" aria-current="true"></button>
+<button type="button" class="hero-dot" aria-label="Show slide 2"></button>
+<button type="button" class="hero-dot" aria-label="Show slide 3"></button>
+<button type="button" class="hero-dot" aria-label="Show slide 4"></button>
+<button type="button" class="hero-pause" aria-label="Pause slideshow"><svg class="i-pause" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><rect x="5" y="4" width="5" height="16" rx="1.5"/><rect x="14" y="4" width="5" height="16" rx="1.5"/></svg><svg class="i-play" aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M7 4.5v15l12-7.5z"/></svg></button>
+</div>
 </section>
+<script>
+  const hero = document.querySelector<HTMLElement>('.hero');
+  if (hero) {
+    const slides = [...hero.querySelectorAll<HTMLElement>('.hero-slide')];
+    const dots = [...hero.querySelectorAll<HTMLButtonElement>('.hero-dot')];
+    const pauseBtn = hero.querySelector<HTMLButtonElement>('.hero-pause')!;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    let current = 0;
+    let stopped = reduce; // the visitor's choice (pause button) or reduced motion
+    let held = false;     // pointer or keyboard focus is inside
+    let timer = 0;
+
+    function show(i: number) {
+      current = (i + slides.length) % slides.length;
+      slides.forEach((s, k) => {
+        s.classList.toggle('is-active', k === current);
+        s.toggleAttribute('inert', k !== current);
+      });
+      dots.forEach((d, k) => d.toggleAttribute('aria-current', k === current));
+      schedule();
+    }
+    function schedule() {
+      window.clearTimeout(timer);
+      if (!stopped && !held && !document.hidden) timer = window.setTimeout(() => show(current + 1), 7000);
+    }
+    function setStopped(v: boolean) {
+      stopped = v;
+      hero!.classList.toggle('is-paused', v);
+      pauseBtn.setAttribute('aria-label', v ? 'Play slideshow' : 'Pause slideshow');
+      schedule();
+    }
+
+    hero.querySelector('.hero-prev')!.addEventListener('click', () => show(current - 1));
+    hero.querySelector('.hero-next')!.addEventListener('click', () => show(current + 1));
+    dots.forEach((d, k) => d.addEventListener('click', () => show(k)));
+    pauseBtn.addEventListener('click', () => setStopped(!stopped));
+    hero.addEventListener('mouseenter', () => { held = true; schedule(); });
+    hero.addEventListener('mouseleave', () => { held = false; schedule(); });
+    hero.addEventListener('focusin', () => { held = true; schedule(); });
+    hero.addEventListener('focusout', (e) => { if (!hero.contains(e.relatedTarget as Node)) { held = false; schedule(); } });
+    document.addEventListener('visibilitychange', schedule);
+    hero.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') show(current - 1);
+      if (e.key === 'ArrowRight') show(current + 1);
+    });
+
+    // Swipe on phones
+    let startX = 0, startY = 0;
+    hero.addEventListener('touchstart', (e) => { startX = e.touches[0].clientX; startY = e.touches[0].clientY; }, { passive: true });
+    hero.addEventListener('touchend', (e) => {
+      const dx = e.changedTouches[0].clientX - startX;
+      const dy = e.changedTouches[0].clientY - startY;
+      if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy)) show(current + (dx < 0 ? 1 : -1));
+    });
+
+    setStopped(stopped);
+  }
+</script>
 
 <!-- Services -->
 <section style="padding: 88px 0">

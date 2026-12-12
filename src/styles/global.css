@@ -138,3 +138,48 @@ details[open] > summary { margin-bottom: 4px; }
   .egg-mountain svg { transition: transform 0.2s ease; }
   .egg-mountain:hover svg { transform: rotate(-6deg) translateY(-2px); }
 }
+
+/* Home hero slideshow. Slides share one grid cell, so the height never jumps. */
+.hero { position: relative; background: #ffffff; overflow: hidden; }
+.hero-track { display: grid; }
+.hero-slide {
+  grid-area: 1 / 1; align-self: center; padding: 64px 0 16px;
+  opacity: 0; visibility: hidden; transition: opacity 0.3s ease, visibility 0s 0.3s;
+}
+/* The old slide fades out first, then the new one fades in, so text never overlaps. */
+.hero-slide.is-active { opacity: 1; visibility: visible; transition: opacity 0.5s ease 0.3s, visibility 0s 0.3s; }
+@container page (max-width: 600px) { .hero-slide { align-self: start; padding-top: 40px; } }
+@media (prefers-reduced-motion: reduce) { .hero-slide { transition: none; } }
+
+.hero-arrow {
+  position: absolute; top: 46%; z-index: 3; transform: translateY(-50%);
+  width: 52px; height: 52px; border-radius: 50%; border: 1px solid #E6ECF2;
+  background: #ffffff; color: #14233C; box-shadow: 0 8px 24px rgba(20, 35, 60, 0.14);
+  display: inline-flex; align-items: center; justify-content: center; cursor: pointer;
+  opacity: 0; transition: opacity 0.2s;
+}
+.hero-prev { left: 14px; }
+.hero-next { right: 14px; }
+.hero:hover .hero-arrow, .hero-arrow:focus-visible { opacity: 1; }
+.hero-arrow:hover { background: #EAF7F0; color: #00804B; }
+@media (hover: none) { .hero-arrow { display: none; } }
+
+.hero-controls { display: flex; align-items: center; justify-content: center; gap: 4px; padding-top: 8px !important; padding-bottom: 24px !important; }
+.hero-dot {
+  width: 28px; height: 28px; padding: 0; border: 0; background: none; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.hero-dot::before {
+  content: ''; width: 10px; height: 10px; border-radius: 999px; background: #C9D4E0;
+  transition: width 0.3s, background 0.3s;
+}
+.hero-dot:hover::before { background: #7F93A8; }
+.hero-dot[aria-current]::before { width: 28px; background: #00804B; }
+.hero-pause {
+  margin-left: 10px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid #D5DEE8;
+  background: #ffffff; color: #3B4B5F; cursor: pointer;
+  display: inline-flex; align-items: center; justify-content: center;
+}
+.hero-pause:hover { color: #00804B; border-color: #00804B; }
+.hero .i-play, .hero.is-paused .i-pause { display: none; }
+.hero.is-paused .i-play { display: block; }
