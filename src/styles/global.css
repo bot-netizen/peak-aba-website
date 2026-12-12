@@ -139,7 +139,7 @@ details[open] > summary { margin-bottom: 4px; }
   .egg-mountain:hover svg { transform: rotate(-6deg) translateY(-2px); }
 }
 
-/* Home hero slideshow. Slides share one grid cell, so the height never jumps. */
+/* Home hero slideshow (no auto-advance). Slides share one grid cell, so the height never jumps. */
 .hero { position: relative; background: #ffffff; overflow: hidden; }
 .hero-track { display: grid; }
 .hero-slide {
@@ -175,11 +175,4 @@ details[open] > summary { margin-bottom: 4px; }
 }
 .hero-dot:hover::before { background: #7F93A8; }
 .hero-dot[aria-current]::before { width: 28px; background: #00804B; }
-.hero-pause {
-  margin-left: 10px; width: 32px; height: 32px; border-radius: 50%; border: 1px solid #D5DEE8;
-  background: #ffffff; color: #3B4B5F; cursor: pointer;
-  display: inline-flex; align-items: center; justify-content: center;
-}
-.hero-pause:hover { color: #00804B; border-color: #00804B; }
-.hero .i-play, .hero.is-paused .i-pause { display: none; }
-.hero.is-paused .i-play { display: block; }
+
