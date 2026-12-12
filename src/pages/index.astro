@@ -7,7 +7,7 @@ import Layout from '../layouts/Layout.astro';
 <div class="wrap" style="display: flex; flex-wrap: wrap; align-items: center; gap: 56px">
 <div style="flex: 1 1 500px; min-width: 0">
 <span style="display: inline-flex; align-items: center; gap: 8px; padding: 6px 14px; border-radius: 999px; background: #EAF7F0; color: #00663C; font-weight: 600; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #00A05E"></span>ABA therapy for children in Brampton</span>
-<h1 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(42px, 5.6cqi, 74px); line-height: 1.04; letter-spacing: -0.02em; margin: 20px 0 20px">Every child can reach their <span style="background: linear-gradient(transparent 62%, #FFD27A 62%); padding: 0 4px">peak</span>.</h1>
+<h1 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(42px, 5.6cqi, 74px); line-height: 1.04; letter-spacing: -0.02em; margin: 20px 0 20px">Every child can reach their <span class="playful egg-trigger" style="background: linear-gradient(transparent 62%, #FFD27A 62%); padding: 0 4px; color: #00804B">peak</span>.</h1>
 <p style="font-size: 19px; color: #3B4B5F; margin: 0 0 28px; max-width: 560px">Centre, home and school-based ABA therapy for children with autism and developmental delays. Every plan is designed by Board Certified Behavior Analysts who are on site every day.</p>
 <div class="stack-sm" style="display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 32px">
 <a href="/contact/" style="display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 56px; padding: 0 28px; border-radius: 999px; background: #00804B; color: #ffffff; text-decoration: none; font-weight: 600; font-size: 17px">Book a consultation<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
@@ -22,6 +22,13 @@ import Layout from '../layouts/Layout.astro';
 <div style="flex: 1 1 440px; min-width: 0; position: relative; display: flex; gap: 18px; align-items: flex-start; justify-content: center; padding: 12px 0 28px">
 <div aria-hidden="true" style="position: absolute; width: 180px; height: 180px; border-radius: 50%; background: #FFD27A; top: -10px; right: 6%; opacity: 0.55"></div>
 <div aria-hidden="true" style="position: absolute; width: 120px; height: 120px; border-radius: 50%; background: #CFE6F7; bottom: 0; left: 2%"></div>
+<!-- Hand-drawn doodles (decoration only) -->
+<svg class="doodle" aria-hidden="true" width="46" height="46" viewBox="0 0 48 48" style="position: absolute; top: 8px; left: 4%; transform: rotate(-12deg)"><path d="M24 5c1.6 6.2 3.4 10.8 5.6 12.6 2.3 1.9 7.4 2.6 13.4 3.4-5.3 2.9-9.1 5.1-10.5 7.5-1.4 2.5-.6 7.8.2 13.5-4.6-4-8.2-6.9-11-7.2-2.8-.3-7.4 2.3-12.6 5.4 2.2-5.6 3.8-9.8 3.2-12.6C11.7 25 8 21.6 4 17.6c6.1.1 10.9 0 13.2-1.3C19.6 14.9 21.6 10.6 24 5z" fill="#FFD27A" stroke="#E39A14" stroke-width="2.2" stroke-linejoin="round"/></svg>
+<svg class="doodle" aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" style="position: absolute; top: 74px; left: 12%"><path d="M12 3v18M3 12h18M6 6l12 12M18 6 6 18" stroke="#2368A8" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/></svg>
+<svg class="doodle" aria-hidden="true" width="120" height="30" viewBox="0 0 120 30" style="position: absolute; bottom: -6px; right: 6%"><path d="M4 18c10-12 18-12 26 0s16 12 26 0 18-12 26 0 18 12 34-2" fill="none" stroke="#00A05E" stroke-width="3.2" stroke-linecap="round"/></svg>
+<div class="egg-trigger egg-mountain" aria-hidden="true" title="" style="position: absolute; top: -40px; right: 0; z-index: 2; cursor: pointer">
+<svg width="74" height="62" viewBox="0 0 74 62"><path d="M3 58 26 18l10 15 9-13 26 38z" fill="#ffffff" stroke="#14233C" stroke-width="2.6" stroke-linejoin="round"/><path d="M19 30l7-12 7 10-4-2-3 4-3-3z" fill="#EAF3FB" stroke="#14233C" stroke-width="2" stroke-linejoin="round"/><path d="M26 18V4" stroke="#14233C" stroke-width="2.4" stroke-linecap="round"/><path d="M26 4l11 4-11 4z" fill="#00A05E" stroke="#00804B" stroke-width="1.6" stroke-linejoin="round"/></svg>
+</div>
 <img src="/images/hero-arms-up.webp" width="900" height="1240" fetchpriority="high" alt="A happy girl raising both arms" style="position: relative; width: 48%; max-width: 260px; aspect-ratio: 3 / 4.4; object-fit: cover; border-radius: 28px; margin-top: 48px; box-shadow: 0 18px 40px rgba(20, 35, 60, 0.14)">
 <img src="/images/high-five.webp" width="511" height="601" alt="A therapist and a child high-fiving at a table" style="position: relative; width: 48%; max-width: 260px; aspect-ratio: 3 / 4.4; object-fit: cover; border-radius: 28px; box-shadow: 0 18px 40px rgba(20, 35, 60, 0.14)">
 <div style="position: absolute; left: 4%; bottom: 8px; display: flex; align-items: center; gap: 12px; padding: 14px 18px; border-radius: 18px; background: #ffffff; box-shadow: 0 12px 30px rgba(20, 35, 60, 0.16); max-width: 270px">
@@ -36,7 +43,7 @@ import Layout from '../layouts/Layout.astro';
 <section style="padding: 88px 0">
 <div class="wrap">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 40px">
-<div style="max-width: 640px"><p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #00804B">Our services</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Support that meets your child where they are</h2></div>
+<div style="max-width: 640px"><p class="eyebrow" style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #00804B">Our services</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Support that meets your child where they are</h2></div>
 <a href="/services/" style="font-weight: 600; text-decoration: none">See all services →</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 24px">
@@ -68,7 +75,7 @@ import Layout from '../layouts/Layout.astro';
 <div style="position: absolute; right: -12px; bottom: -20px; background: #14233C; color: #ffffff; border-radius: 20px; padding: 18px 22px; max-width: 250px; box-shadow: 0 14px 30px rgba(20, 35, 60, 0.2)"><strong style="display: block; font-family: Outfit, sans-serif; font-size: 20px; line-height: 1.2">BCBAs on site, every day</strong><span style="font-size: 14px; opacity: 0.85; line-height: 1.4">They supervise every program and step in 1:1 when needed.</span></div>
 </div>
 <div style="flex: 1 1 480px; min-width: 0">
-<p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #00663C">What we work on</p>
+<p class="eyebrow" style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #00663C">What we work on</p>
 <h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0 0 16px">Skills for school, home and everyday life</h2>
 <p style="margin: 0 0 28px; color: #3B4B5F">Each program starts with an assessment of your child's skills and preferences, then sets goals that fit their age, abilities and your family.</p>
 <ul style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px 20px; font-weight: 500; line-height: 1.35">
@@ -90,7 +97,7 @@ import Layout from '../layouts/Layout.astro';
 <!-- How it works -->
 <section style="padding: 88px 0">
 <div class="wrap">
-<div style="text-align: center; max-width: 680px; margin: 0 auto 48px"><p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #2368A8">Getting started</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0 0 14px">Four simple steps to your child's first session</h2><p style="margin: 0; color: #3B4B5F">You're not doing this alone. We guide your family at every step.</p></div>
+<div style="text-align: center; max-width: 680px; margin: 0 auto 48px"><p class="eyebrow" style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #2368A8">Getting started</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0 0 14px">Four simple steps to your child's first session</h2><p style="margin: 0; color: #3B4B5F">You're not doing this alone. We guide your family at every step.</p></div>
 <ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 20px">
 <li style="padding: 28px 24px; border-radius: 24px; background: #F5F8FB"><span style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; background: #00804B; color: #ffffff; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-weight: 700; font-size: 20px">1</span><strong style="display: block; font-family: Outfit, sans-serif; font-size: 21px; margin: 16px 0 6px">Reach out</strong><span style="font-size: 15px; color: #4A5A6E; line-height: 1.5">Call us or send the short form. We'll answer your questions and explain your options.</span></li>
 <li style="padding: 28px 24px; border-radius: 24px; background: #F5F8FB"><span style="display: inline-flex; width: 44px; height: 44px; border-radius: 50%; background: #2368A8; color: #ffffff; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-weight: 700; font-size: 20px">2</span><strong style="display: block; font-family: Outfit, sans-serif; font-size: 21px; margin: 16px 0 6px">Meet and assess</strong><span style="font-size: 15px; color: #4A5A6E; line-height: 1.5">A BCBA gets to know your child and assesses their current skills and interests.</span></li>
@@ -114,7 +121,7 @@ import Layout from '../layouts/Layout.astro';
 <section style="background: #FFF8EC; padding: 88px 0">
 <div class="wrap">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 40px">
-<div style="max-width: 640px"><p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #A3620A">Programs &amp; events</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Groups and camps for growing together</h2></div>
+<div style="max-width: 640px"><p class="eyebrow" style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #A3620A">Programs &amp; events</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Groups and camps for growing together</h2></div>
 <a href="/programs-events/" style="font-weight: 600; text-decoration: none">All programs →</a>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
@@ -138,7 +145,7 @@ import Layout from '../layouts/Layout.astro';
 <section style="padding: 88px 0">
 <div class="wrap">
 <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px; margin-bottom: 40px">
-<div style="max-width: 640px"><p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #00804B">What families say</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Real progress, in their words</h2></div>
+<div style="max-width: 640px"><p class="eyebrow" style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #00804B">What families say</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Real progress, in their words</h2></div>
 <div style="display: flex; align-items: center; gap: 12px"><span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 40px">4.2</span><span style="line-height: 1.3"><span style="color: #E39A14; font-size: 20px; letter-spacing: 2px" aria-label="4 out of 5 stars">★★★★☆</span><span style="display: block; font-size: 14px; color: #4A5A6E">[number] Google reviews</span><a href="https://www.google.com/maps/search/?api=1&amp;query=Peak%20ABA%20Services%20Brampton" target="_blank" rel="noopener" style="font-size: 14px; font-weight: 600">Read them on Google →</a></span></div>
 </div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
@@ -152,7 +159,7 @@ import Layout from '../layouts/Layout.astro';
 <!-- Locations -->
 <section style="background: #EAF7F0; padding: 88px 0">
 <div class="wrap">
-<div style="max-width: 640px; margin-bottom: 40px"><p style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #2368A8">Visit us</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Two centres in Brampton</h2></div>
+<div style="max-width: 640px; margin-bottom: 40px"><p class="eyebrow" style="margin: 0 0 10px; font-weight: 600; font-size: 14px; letter-spacing: 0.08em; text-transform: uppercase; color: #2368A8">Visit us</p><h2 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: clamp(32px, 3.6cqi, 46px); line-height: 1.12; margin: 0">Two centres in Brampton</h2></div>
 <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 24px">
 <div style="background: #ffffff; border-radius: 24px; overflow: hidden; display: flex; flex-direction: column">
 <iframe src="https://maps.google.com/maps?q=Peak%20ABA%20Services%2C%208887%20The%20Gore%20Rd%2C%20Unit%2041%2C%20Brampton%2C%20ON%20L6P%202K9&amp;z=15&amp;output=embed" title="Map of the The Gore Road centre" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="width: 100%; aspect-ratio: 16 / 7; border: 0; display: block"></iframe>

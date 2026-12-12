@@ -1,0 +1,49 @@
+---
+// A small surprise: tap the word "peak" or the little mountain five times and
+// a few stars float up. No sound. With "reduce motion" on, only a note shows.
+---
+<div class="egg-toast" role="status" aria-live="polite"></div>
+<script>
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  const colours = ['#FFD27A', '#00A05E', '#2368A8', '#E39A14', '#7CC4A4'];
+
+  function toast(text: string) {
+    const el = document.querySelector<HTMLElement>('.egg-toast');
+    if (!el) return;
+    el.textContent = text;
+    el.classList.add('show');
+    window.setTimeout(() => { el.classList.remove('show'); el.textContent = ''; }, 2600);
+  }
+
+  function burst(x: number, y: number) {
+    for (let i = 0; i < 14; i++) {
+      const star = document.createElement('span');
+      star.className = 'egg-star';
+      star.textContent = '★';
+      star.style.left = `${x}px`;
+      star.style.top = `${y}px`;
+      star.style.color = colours[i % colours.length];
+      star.style.fontSize = `${14 + Math.random() * 16}px`;
+      star.style.setProperty('--dx', `${(Math.random() - 0.5) * 220}px`);
+      star.style.setProperty('--dy', `${-140 - Math.random() * 140}px`);
+      star.style.setProperty('--spin', `${(Math.random() - 0.5) * 300}deg`);
+      star.style.animationDelay = `${Math.random() * 120}ms`;
+      document.body.appendChild(star);
+      star.addEventListener('animationend', () => star.remove());
+    }
+  }
+
+  let count = 0;
+  let timer = 0;
+  document.querySelectorAll<HTMLElement>('.egg-trigger').forEach((el) => {
+    el.addEventListener('click', (event) => {
+      count += 1;
+      window.clearTimeout(timer);
+      timer = window.setTimeout(() => { count = 0; }, 2500);
+      if (count < 5) return;
+      count = 0;
+      if (!reduce.matches) burst(event.clientX, event.clientY);
+      toast('You reached the peak! ★');
+    });
+  });
+</script>

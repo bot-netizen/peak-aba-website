@@ -2,9 +2,39 @@
 import Layout from '../layouts/Layout.astro';
 ---
 <Layout title="Page not found | Peak ABA Services" description="The page you were looking for could not be found.">
-<section style="padding: 96px 0 24px; text-align: center">
+<section style="padding: 64px 0 48px; text-align: center">
 <div class="wrap" style="max-width: 640px">
-<p style="margin: 0 0 8px; font-family: Outfit, sans-serif; font-weight: 700; font-size: 72px; color: #00804B; line-height: 1">404</p>
+<div style="position: relative; display: inline-block; margin-bottom: 8px">
+<p class="playful" style="position: relative; margin: 0 0 6px; display: inline-block; padding: 10px 18px; border-radius: 20px; background: #EAF7F0; color: #00663C; font-size: 19px">Oops! This trail doesn't go anywhere.</p>
+<svg class="egg-trigger" aria-hidden="true" width="260" height="210" viewBox="0 0 260 210" style="display: block; margin: 0 auto; cursor: pointer">
+<!-- hill and trail sign -->
+<path d="M0 200c40-26 90-38 130-38s92 12 130 38z" fill="#DDF1E6"/>
+<path d="M205 182v-58" stroke="#8A5208" stroke-width="5" stroke-linecap="round"/>
+<path d="M186 112h44l10 12-10 12h-44z" fill="#FFD27A" stroke="#E39A14" stroke-width="2.5" stroke-linejoin="round"/>
+<text x="208" y="131" text-anchor="middle" font-family="Fredoka, Outfit, sans-serif" font-weight="700" font-size="20" fill="#14233C">404</text>
+<!-- legs -->
+<path d="M70 150v32M86 152v30M122 152v30M138 150v32" stroke="#14233C" stroke-width="6" stroke-linecap="round"/>
+<!-- body and tail -->
+<path d="M52 118c4-6 10-6 12 0" fill="none" stroke="#14233C" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="104" cy="134" rx="50" ry="28" fill="#ffffff" stroke="#14233C" stroke-width="3"/>
+<!-- horns -->
+<path d="M150 74c-4-18 4-32 20-34-10 8-12 18-8 30" fill="#FFF4DD" stroke="#14233C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M164 72c2-16 14-26 28-24-10 6-14 14-14 26" fill="#FFF4DD" stroke="#14233C" stroke-width="3" stroke-linejoin="round"/>
+<!-- ears -->
+<path d="M146 86c-14-2-22 4-26 10 10 2 18 0 26-4" fill="#ffffff" stroke="#14233C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M190 84c12-4 22 0 26 6-10 4-18 2-26-2" fill="#ffffff" stroke="#14233C" stroke-width="3" stroke-linejoin="round"/>
+<!-- head -->
+<path d="M146 82c4-10 36-12 44 0 6 10 2 36-8 46-6 6-22 6-28 0-10-10-14-34-8-46z" fill="#ffffff" stroke="#14233C" stroke-width="3" stroke-linejoin="round"/>
+<path d="M160 128c2 10 8 16 8 16s6-6 8-16" fill="#ffffff" stroke="#14233C" stroke-width="3" stroke-linejoin="round"/>
+<circle cx="158" cy="98" r="4.5" fill="#14233C"/><circle cx="178" cy="98" r="4.5" fill="#14233C"/>
+<circle cx="159.5" cy="96.5" r="1.4" fill="#ffffff"/><circle cx="179.5" cy="96.5" r="1.4" fill="#ffffff"/>
+<ellipse cx="152" cy="110" rx="5" ry="3" fill="#FFD2C4"/><ellipse cx="184" cy="110" rx="5" ry="3" fill="#FFD2C4"/>
+<path d="M163 115c3 3 7 3 10 0" fill="none" stroke="#14233C" stroke-width="2.6" stroke-linecap="round"/>
+<!-- little bell -->
+<path d="M150 128c8 6 28 6 36 0" fill="none" stroke="#00804B" stroke-width="4" stroke-linecap="round"/>
+<circle cx="168" cy="140" r="5" fill="#FFD27A" stroke="#E39A14" stroke-width="2"/>
+</svg>
+</div>
 <h1 style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 36px; margin: 0 0 12px">We couldn't find that page</h1>
 <p style="margin: 0 0 28px; color: #3B4B5F">It may have moved when we updated our website. Try one of these instead.</p>
 <div class="stack-sm" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 12px">

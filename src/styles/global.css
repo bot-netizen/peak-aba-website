@@ -13,6 +13,19 @@
   src: url('../assets/fonts/inter-latin-wght-normal.woff2') format('woff2-variations');
 }
 
+@font-face {
+  font-family: Fredoka; font-style: normal; font-display: swap; font-weight: 300 700;
+  src: url('../assets/fonts/fredoka-latin-wght-normal.woff2') format('woff2-variations');
+}
+
+/* Playful accents: Fredoka is used only for small labels and the word "peak". */
+.eyebrow {
+  font-family: Fredoka, Outfit, sans-serif;
+  font-size: 18px !important; font-weight: 600 !important;
+  letter-spacing: 0 !important; text-transform: none !important;
+}
+.playful { font-family: Fredoka, Outfit, sans-serif; font-weight: 600; }
+
 *, *::before, *::after { box-sizing: border-box; }
 
 html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
@@ -98,4 +111,29 @@ details[open] > summary { margin-bottom: 4px; }
   .mobile-cta-book { background: #00804B; color: #ffffff; }
   .mobile-cta-book:hover { color: #ffffff; }
   body { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
+}
+
+/* Easter egg: floating stars and a short note. */
+.egg-star {
+  position: fixed; z-index: 90; pointer-events: none; line-height: 1;
+  transform: translate(-50%, -50%);
+  animation: egg-float 1.5s ease-out forwards;
+}
+@keyframes egg-float {
+  0% { opacity: 0; transform: translate(-50%, -50%) scale(0.4); }
+  15% { opacity: 1; }
+  100% { opacity: 0; transform: translate(calc(-50% + var(--dx)), calc(-50% + var(--dy))) rotate(var(--spin)) scale(1); }
+}
+.egg-toast {
+  position: fixed; left: 50%; bottom: 96px; z-index: 91; transform: translate(-50%, 12px);
+  padding: 12px 20px; border-radius: 999px; background: #14233C; color: #ffffff;
+  font-family: Fredoka, Outfit, sans-serif; font-weight: 600; font-size: 17px; white-space: nowrap;
+  opacity: 0; pointer-events: none; transition: opacity 0.25s, transform 0.25s;
+}
+.egg-toast:empty { padding: 0; }
+.egg-toast.show { opacity: 1; transform: translate(-50%, 0); }
+@media (prefers-reduced-motion: reduce) { .egg-toast { transition: none; transform: translate(-50%, 0); } }
+@media (prefers-reduced-motion: no-preference) {
+  .egg-mountain svg { transition: transform 0.2s ease; }
+  .egg-mountain:hover svg { transform: rotate(-6deg) translateY(-2px); }
 }
